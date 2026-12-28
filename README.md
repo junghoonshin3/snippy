@@ -1,0 +1,58 @@
+<p align="center">
+  <img src="Snippy.png" alt="" width="100" height="100">
+</p>
+<h1 align="center">Snippy</h1>
+<p align="center">
+  <b>첫 줄부터 마지막 줄까지, 한 번의 드래그로.</b><br>
+  macOS용 무료 스크롤 캡처 앱
+</p>
+<p align="center">
+  <a href="https://github.com/junghoonshin3/snippy/releases/latest/download/Snippy.dmg"><strong>Mac용 Snippy 무료 다운로드 ↓</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/junghoonshin3/snippy/releases/latest">버전 정보와 체크섬</a>
+</p>
+<p align="center">
+  macOS 14 Sonoma 이상 &nbsp; · &nbsp; Apple Silicon 및 Intel &nbsp; · &nbsp; 한국어
+</p>
+
+## 설치하기
+
+1. 위의 **Mac용 Snippy 무료 다운로드**를 눌러 `Snippy.dmg`를 엽니다.
+2. **Snippy**를 **Applications(응용 프로그램)** 폴더로 드래그한 뒤, 응용 프로그램 폴더에서 실행합니다.
+3. Snippy 설정에서 **화면 기록**과 **손쉬운 사용**을 허용합니다. macOS가 요청하면 앱을 다시 엽니다.
+4. 메뉴 막대의 뷰파인더 아이콘에서 **캡처 시작**을 누릅니다.
+
+> [!IMPORTANT]
+> 이 버전은 Apple 공증을 받지 않아 macOS가 첫 실행을 차단할 수 있습니다. 다운로드 출처를 신뢰하는 경우에만 [Apple의 앱 안전하게 열기 안내](https://support.apple.com/ko-kr/102445)를 확인하세요. 악성 소프트웨어 또는 앱 손상 경고가 표시되면 실행하지 마세요.
+
+## 긴 화면 캡처하기
+
+**⌘⇧4**를 쓰려면 **시스템 설정 → 키보드 → 키보드 단축키 → 스크린샷**에서 같은 단축키를 쓰는 기본 영역 캡처 항목을 해제하세요. 기본 단축키를 유지하려면 메뉴 막대에서 시작하세요.
+
+| 원하는 동작 | 사용 방법 |
+| --- | --- |
+| 일반 캡처 | 시작점을 누르고 원하는 영역까지 드래그한 뒤 놓습니다. |
+| 긴 캡처 | 본문에서 드래그한 채 위나 아래 민트색 경계에 머무르면 자동으로 스크롤됩니다. |
+| 끝점 조절 | 본문 안으로 돌아오면 멈춥니다. 지나쳤다면 반대쪽 경계로 이동한 뒤 원하는 줄에서 놓습니다. |
+| 취소 | 드래그 중 Esc를 누르거나 마우스 오른쪽 버튼을 누릅니다. |
+
+오른쪽 아래 미리보기를 클릭하면 크게 볼 수 있습니다. 우클릭하면 저장, 복사, 버리기를 선택할 수 있습니다. 그대로 두면 5초 뒤 데스크탑에 PNG로 저장하고 클립보드에도 복사합니다.
+
+한 번에 한 화면의 세로 스크롤 영역 하나를 지원합니다. 앱이 스크롤 영역 정보를 제공하지 않아 민트색 경계가 보이지 않으면 일반 캡처만 가능합니다.
+
+## 권한과 개인정보
+
+**화면 기록**은 이미지를 만들 때, **손쉬운 사용**은 스크롤할 영역을 찾고 움직일 때 사용합니다. Snippy가 캡처한 이미지는 Mac 안에서 처리하며 외부 서버에 전송하지 않습니다.
+
+누구나 무료로 내려받아 사용할 수 있습니다. 이 저장소에는 사용 안내와 아이콘만 담겨 있습니다. 설치할 때는 GitHub가 자동 생성하는 소스 압축 파일 대신 **Snippy.dmg**를 선택하세요.
+
+<details>
+<summary><strong>English · Download and quick start</strong></summary>
+
+[Download Snippy for Mac](https://github.com/junghoonshin3/snippy/releases/latest/download/Snippy.dmg) for free. Requires macOS 14 or later on Apple silicon or Intel. The app interface is in Korean.
+
+Open the DMG, drag Snippy to Applications, and launch it there. This build is not notarized by Apple. If macOS blocks it, review [Apple’s safety guidance](https://support.apple.com/en-us/102445) and proceed only if you trust the source.
+
+Allow Screen Recording and Accessibility, then choose **캡처 시작** from the menu bar. Drag inside a scrollable area and hold near its mint top or bottom edge. Move back inside to stop scrolling and release to capture. Right-click the preview to choose an action. After five seconds, Snippy saves a PNG to the Desktop and copies the image to the clipboard. Captures are processed locally.
+
+</details>
