@@ -50,6 +50,11 @@
 
 **화면 기록**은 이미지를 만들 때, **손쉬운 사용**은 스크롤할 영역을 찾고 움직일 때 사용합니다. Snippy가 캡처한 이미지는 Mac 안에서 처리하며 외부 서버에 전송하지 않습니다.
 
+**0.4.1부터 사용 통계 공유가 기본으로 켜집니다.** 일반·스크롤 캡처, 취소, 실패, 저장·복사 및 버리기 횟수를 기기에서 집계하고, 기능 개선을 위해 사용 기록이 있을 때 하루 최대 한 번 PostHog 미국 서버에 보냅니다. 연결 시 IP 주소가 서버에 전달됩니다. 위치 분석과 개인 프로필 생성을 요청하지 않으며, 이미지, 클립보드 내용, 파일명, 창 제목, URL, 사용자 및 기기 ID를 통계에 포함하지 않습니다.
+
+- 메뉴 막대에서 **사용 통계 공유**를 해제하면 전송이 중지되고 이 Mac에 쌓인 통계와 전송 대기분이 삭제됩니다. 이미 전송한 수치는 영향을 받지 않습니다.
+- **설정 및 사용법… → 사용 통계…**에서 항목별 횟수와 설정을 확인할 수 있습니다. 통계를 꺼도 캡처와 업데이트 기능을 계속 사용할 수 있습니다.
+
 누구나 무료로 내려받아 사용할 수 있습니다. 이 저장소에는 사용 안내와 아이콘만 담겨 있습니다. 설치할 때는 GitHub가 자동 생성하는 소스 압축 파일 대신 **Snippy.dmg**를 선택하세요.
 
 <details>
@@ -62,5 +67,7 @@ Open the DMG, drag Snippy to Applications, and launch it there. This build is no
 On version 0.3.2 or earlier, quit Snippy and replace it with the latest version once. From 0.4.0, use **업데이트 확인…** in the menu bar. Snippy checks GitHub daily by default. To turn this off, uncheck **새 버전 자동 확인**. You choose when to install.
 
 Allow Screen Recording and Accessibility, then choose **캡처 시작** from the menu bar. Drag inside a scrollable area and hold near its mint top or bottom edge. Move back inside to stop scrolling and release to capture. Right-click the preview to choose an action. After five seconds, Snippy saves a PNG to the Desktop and copies the image to the clipboard. Captures are processed locally.
+
+From 0.4.1, **usage sharing is on by default**. When the app is used, it sends counts of capture and export actions to PostHog in the US at most once per day. The server receives the connection IP address. Reports exclude captures, clipboard contents, filenames, window titles, URLs, and user and device IDs. To stop sharing and clear local and pending counts, uncheck **사용 통계 공유** in the menu bar. This does not delete prior reports.
 
 </details>
