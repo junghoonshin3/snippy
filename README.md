@@ -25,6 +25,12 @@
 > [!IMPORTANT]
 > 이 버전은 Apple 공증을 받지 않아 macOS가 첫 실행을 차단할 수 있습니다. 다운로드 출처를 신뢰하는 경우에만 [Apple의 앱 안전하게 열기 안내](https://support.apple.com/ko-kr/102445)를 확인하세요. 악성 소프트웨어 또는 앱 손상 경고가 표시되면 실행하지 마세요.
 
+## 앱에서 업데이트하기
+
+- **0.3.2 이하**를 사용 중이면 메뉴 막대에서 Snippy를 종료하세요. [최신 DMG](https://github.com/junghoonshin3/snippy/releases/latest/download/Snippy.dmg)를 열어 기존 앱을 교체하고 다시 실행하세요. 이 과정은 처음 한 번만 필요합니다.
+- **0.4.0부터** 메뉴 막대의 Snippy 아이콘 → **업데이트 확인…**에서 새 버전을 설치하고 다시 실행할 수 있습니다. DMG 안에서 실행 중이라면 먼저 응용 프로그램 폴더로 옮겨 주세요.
+- **새 버전 자동 확인**을 켜 두면 하루 한 번 GitHub에서 새 버전을 확인합니다. 새 버전이 있으면 메뉴 막대에 다운로드 아이콘이 나타납니다. 설치는 사용자가 선택할 때만 진행합니다. 업데이트 안내 파일과 설치 파일은 서명을 확인합니다.
+
 ## 긴 화면 캡처하기
 
 **⌘⇧4**를 쓰려면 **시스템 설정 → 키보드 → 키보드 단축키 → 스크린샷**에서 같은 단축키를 쓰는 기본 영역 캡처 항목을 해제하세요. 기본 단축키를 유지하려면 메뉴 막대에서 시작하세요.
@@ -52,6 +58,8 @@
 [Download Snippy for Mac](https://github.com/junghoonshin3/snippy/releases/latest/download/Snippy.dmg) for free. Requires macOS 14 or later on Apple silicon or Intel. The app interface is in Korean.
 
 Open the DMG, drag Snippy to Applications, and launch it there. This build is not notarized by Apple. If macOS blocks it, review [Apple’s safety guidance](https://support.apple.com/en-us/102445) and proceed only if you trust the source.
+
+On version 0.3.2 or earlier, quit Snippy and replace it with the latest version once. From 0.4.0, use **업데이트 확인…** in the menu bar. Snippy checks GitHub daily by default. To turn this off, uncheck **새 버전 자동 확인**. You choose when to install.
 
 Allow Screen Recording and Accessibility, then choose **캡처 시작** from the menu bar. Drag inside a scrollable area and hold near its mint top or bottom edge. Move back inside to stop scrolling and release to capture. Right-click the preview to choose an action. After five seconds, Snippy saves a PNG to the Desktop and copies the image to the clipboard. Captures are processed locally.
 
