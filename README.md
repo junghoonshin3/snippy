@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Snippy</h1>
 <p align="center">
-  <b>긴 웹페이지도, 채팅창도, 넓은 표도 한 번의 드래그로 캡처하세요.</b><br>
+  <b>한 번의 드래그로 화면 밖의 내용까지 캡처하세요.</b><br>
   macOS 14 Sonoma 이상 &nbsp; · &nbsp; Apple Silicon 및 Intel &nbsp; · &nbsp; 한국어
 </p>
 <p align="center">
@@ -12,13 +12,9 @@
   <a href="https://github.com/junghoonshin3/snippy/releases/latest">최신 버전과 체크섬</a>
 </p>
 
-**⌘⇧4**를 누르고 원하는 부분을 드래그하세요. 선택한 부분만 밝게 남습니다. 마우스를 누른 채 민트색 경계에 머무르면 화면이 스크롤됩니다. **손을 놓은 곳이 캡처의 끝점**입니다.
+Snippy는 Mac 메뉴 막대에서 실행하는 무료 스크롤 캡처 앱입니다.
 
-## 0.4.33에서 달라진 점
-
-- 재생 중인 영상이 가로로 잘려 보이던 문제를 고쳤습니다. 페이지를 따라 움직이는 플레이어가 한 번이라도 온전히 보이면 영상 부분은 한 시점의 화면으로 담습니다. 재생은 계속됩니다.
-- 긴 페이지는 처음 누른 위치에서 위아래로 얼마나 움직일 수 있는지 먼저 확인합니다. 실시간으로 바뀌는 점수나 배너가 있어도 주변 글자와 테두리를 기준으로 화면을 연결합니다.
-- 웹페이지 안의 채팅창과 표를 구분하는 방식을 개선했습니다. 인식된 표에서는 가로와 세로를 오가거나 대각선으로 드래그할 수 있습니다.
+지금 사용 중인 앱에서 **⌘⇧4**를 누르고 원하는 영역을 드래그하세요. 마우스를 누른 채 민트색 경계에 잠시 머무르면 화면이 자동으로 스크롤되며 선택 영역이 늘어납니다. **손을 놓으면 처음 누른 곳부터 놓은 곳까지 한 장의 이미지로 담깁니다.**
 
 ## 설치와 업데이트
 
@@ -33,9 +29,11 @@
 
 **0.3.2 이하**에서는 Snippy를 종료하고 최신 DMG로 기존 앱을 한 번 교체하세요. 이 저장소에는 사용 안내와 아이콘만 있습니다. GitHub가 자동 생성하는 소스 압축 파일에는 앱이 들어 있지 않습니다.
 
-## 어디에서 드래그할까요?
+## 스크롤 캡처 사용 예시
 
-| 캡처 대상 | 시작할 곳과 조작 방법 |
+선택한 영역만 밝게 표시됩니다. 스크롤할 곳이 여러 군데라면 움직이고 싶은 영역 안에서 드래그를 시작하세요.
+
+| 예시 | 시작할 곳과 조작 방법 |
 | --- | --- |
 | 화면의 일부 | 시작점을 누르고 원하는 크기까지 드래그한 뒤 놓습니다. |
 | 긴 글이나 넓은 문서 | 본문에서 시작해 위·아래 또는 좌·우 경계에 잠시 머무릅니다. 한 번의 드래그에서 한 축으로 왕복할 수 있습니다. |
@@ -63,6 +61,12 @@
 
 한 번에 한 디스플레이의 스크롤 영역 하나를 캡처합니다. 표에서 확인할 수 없는 빈 부분이 남으면 불완전한 이미지를 저장하지 않습니다.
 
+## 0.4.33에서 달라진 점
+
+- 재생 중인 영상이 가로로 잘려 보이던 문제를 고쳤습니다. 페이지를 따라 움직이는 플레이어가 한 번이라도 온전히 보이면 영상 부분은 한 시점의 화면으로 담습니다. 재생은 계속됩니다.
+- 긴 페이지는 처음 누른 위치에서 위아래로 얼마나 움직일 수 있는지 먼저 확인합니다. 실시간으로 바뀌는 점수나 배너가 있어도 주변 글자와 테두리를 기준으로 화면을 연결합니다.
+- 웹페이지 안의 채팅창과 표를 구분하는 방식을 개선했습니다. 인식된 표에서는 가로와 세로를 오가거나 대각선으로 드래그할 수 있습니다.
+
 ## 권한과 사용 통계
 
 **화면 기록**은 화면 이미지를 읽고 **손쉬운 사용**은 드래그와 스크롤을 처리하는 데 씁니다. 캡처 이미지는 Mac에서 처리하며 외부로 보내지 않습니다.
@@ -76,7 +80,7 @@
 
 [Download Snippy for Mac](https://github.com/junghoonshin3/snippy/releases/latest/download/Snippy.dmg) for free. Requires macOS 14 or later on Apple silicon or Intel. The interface is in Korean. Drag Snippy to Applications and launch it there. This build is not notarized by Apple. If macOS blocks it, review [Apple’s safety guidance](https://support.apple.com/en-us/102445) and proceed only if you trust the source.
 
-Allow Screen Recording and Accessibility. Choose **캡처 시작** in the menu bar, drag inside the content and hold at a mint edge to scroll. Recognized grids also support diagonal scrolling at corners. Move back inside to stop and release to capture. Press Esc to cancel. Click the preview to inspect it or right-click for options. Complete captures save to your Desktop and clipboard after five seconds. Partial captures require a manual save.
+Allow Screen Recording and Accessibility. In the app you’re using, choose **캡처 시작** from the Snippy menu. Drag to select an area and hold at a mint edge to scroll beyond the visible screen. Recognized grids also support diagonal scrolling at corners. Move back inside to stop and release to capture. Press Esc to cancel. Click the preview to inspect it or right-click for options. Complete captures save to your Desktop and clipboard after five seconds. Partial captures require a manual save.
 
 From 0.4.0, select **업데이트 확인…** in the menu bar. Older versions require one manual replacement. Snippy checks GitHub daily by default. You decide when to install.
 
