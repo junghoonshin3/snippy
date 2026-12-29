@@ -3,71 +3,83 @@
 </p>
 <h1 align="center">Snippy</h1>
 <p align="center">
-  <b>첫 줄부터 마지막 줄까지, 한 번의 드래그로.</b><br>
-  macOS용 무료 스크롤 캡처 앱
+  <b>긴 웹페이지도, 채팅창도, 넓은 표도 한 번의 드래그로 캡처하세요.</b><br>
+  macOS 14 Sonoma 이상 &nbsp; · &nbsp; Apple Silicon 및 Intel &nbsp; · &nbsp; 한국어
 </p>
 <p align="center">
   <a href="https://github.com/junghoonshin3/snippy/releases/latest/download/Snippy.dmg"><strong>Mac용 Snippy 무료 다운로드 ↓</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/junghoonshin3/snippy/releases/latest">버전 정보와 체크섬</a>
-</p>
-<p align="center">
-  macOS 14 Sonoma 이상 &nbsp; · &nbsp; Apple Silicon 및 Intel &nbsp; · &nbsp; 한국어
+  <a href="https://github.com/junghoonshin3/snippy/releases/latest">최신 버전과 체크섬</a>
 </p>
 
-## 설치하기
+**⌘⇧4**를 누르고 원하는 부분을 드래그하세요. 선택한 부분만 밝게 남습니다. 마우스를 누른 채 민트색 경계에 머무르면 화면이 스크롤됩니다. **손을 놓은 곳이 캡처의 끝점**입니다.
 
-1. 위의 **Mac용 Snippy 무료 다운로드**를 눌러 `Snippy.dmg`를 엽니다.
-2. **Snippy**를 **Applications(응용 프로그램)** 폴더로 드래그한 뒤, 응용 프로그램 폴더에서 실행합니다.
-3. Snippy 설정에서 **화면 기록**과 **손쉬운 사용**을 허용합니다. macOS가 요청하면 앱을 다시 엽니다.
-4. 메뉴 막대의 뷰파인더 아이콘에서 **캡처 시작**을 누릅니다.
+## 0.4.33에서 달라진 점
+
+- 재생 중인 영상이 가로로 잘려 보이던 문제를 고쳤습니다. 페이지를 따라 움직이는 플레이어가 한 번이라도 온전히 보이면 영상 부분은 한 시점의 화면으로 담습니다. 재생은 계속됩니다.
+- 긴 페이지는 처음 누른 위치에서 위아래로 얼마나 움직일 수 있는지 먼저 확인합니다. 실시간으로 바뀌는 점수나 배너가 있어도 주변 글자와 테두리를 기준으로 화면을 연결합니다.
+- 웹페이지 안의 채팅창과 표를 구분하는 방식을 개선했습니다. 인식된 표에서는 가로와 세로를 오가거나 대각선으로 드래그할 수 있습니다.
+
+## 설치와 업데이트
+
+1. [Snippy.dmg](https://github.com/junghoonshin3/snippy/releases/latest/download/Snippy.dmg)를 열어 **Snippy**를 **응용 프로그램(Applications)** 폴더로 드래그하고 그곳에서 실행합니다.
+2. Snippy의 **설정 및 사용법…**에서 **화면 기록**과 **손쉬운 사용**을 허용합니다. macOS가 요청하면 앱을 종료하고 다시 엽니다. **다시 확인**을 누르면 현재 권한과 단축키 상태를 읽습니다.
+3. **⌘⇧4**를 쓰려면 **시스템 설정 → 키보드 → 키보드 단축키 → 스크린샷**에서 같은 조합의 영역 캡처 항목을 해제합니다. 숫자 4 키를 사용합니다. 기본 단축키를 유지하려면 메뉴 막대의 Snippy 아이콘에서 **캡처 시작**을 누르세요.
 
 > [!IMPORTANT]
-> 이 버전은 Apple 공증을 받지 않아 macOS가 첫 실행을 차단할 수 있습니다. 다운로드 출처를 신뢰하는 경우에만 [Apple의 앱 안전하게 열기 안내](https://support.apple.com/ko-kr/102445)를 확인하세요. 악성 소프트웨어 또는 앱 손상 경고가 표시되면 실행하지 마세요.
+> 이 배포본은 Apple 공증을 받지 않아 macOS가 첫 실행을 차단할 수 있습니다. 출처를 신뢰하는 경우에만 [Apple의 앱 안전하게 열기 안내](https://support.apple.com/ko-kr/102445)를 확인하세요. 악성 소프트웨어 또는 손상 경고가 표시되면 실행하지 마세요.
 
-## 앱에서 업데이트하기
+**0.4.0 이상**에서는 메뉴 막대에서 **업데이트 확인…**을 누르면 됩니다. **새 버전 자동 확인**이 켜져 있으면 하루 한 번 GitHub를 확인하고, 새 버전이 있을 때 다운로드 아이콘으로 알려 줍니다. 사용자가 설치를 선택하면 업데이트 안내 파일과 설치 파일의 서명을 검증합니다.
 
-- **0.3.2 이하**를 사용 중이면 메뉴 막대에서 Snippy를 종료하세요. [최신 DMG](https://github.com/junghoonshin3/snippy/releases/latest/download/Snippy.dmg)를 열어 기존 앱을 교체하고 다시 실행하세요. 이 과정은 처음 한 번만 필요합니다.
-- **0.4.0부터** 메뉴 막대의 Snippy 아이콘 → **업데이트 확인…**에서 새 버전을 설치하고 다시 실행할 수 있습니다. DMG 안에서 실행 중이라면 먼저 응용 프로그램 폴더로 옮겨 주세요.
-- **새 버전 자동 확인**을 켜 두면 하루 한 번 GitHub에서 새 버전을 확인합니다. 새 버전이 있으면 메뉴 막대에 다운로드 아이콘이 나타납니다. 설치는 사용자가 선택할 때만 진행합니다. 업데이트 안내 파일과 설치 파일은 서명을 확인합니다.
+**0.3.2 이하**에서는 Snippy를 종료하고 최신 DMG로 기존 앱을 한 번 교체하세요. 이 저장소에는 사용 안내와 아이콘만 있습니다. GitHub가 자동 생성하는 소스 압축 파일에는 앱이 들어 있지 않습니다.
 
-## 긴 화면 캡처하기
+## 어디에서 드래그할까요?
 
-**⌘⇧4**를 쓰려면 **시스템 설정 → 키보드 → 키보드 단축키 → 스크린샷**에서 같은 단축키를 쓰는 기본 영역 캡처 항목을 해제하세요. 기본 단축키를 유지하려면 메뉴 막대에서 시작하세요.
-
-| 원하는 동작 | 사용 방법 |
+| 캡처 대상 | 시작할 곳과 조작 방법 |
 | --- | --- |
-| 일반 캡처 | 시작점을 누르고 원하는 영역까지 드래그한 뒤 놓습니다. |
-| 긴 캡처 | 본문에서 드래그한 채 위나 아래 민트색 경계에 머무르면 자동으로 스크롤됩니다. |
-| 끝점 조절 | 본문 안으로 돌아오면 멈춥니다. 지나쳤다면 반대쪽 경계로 이동한 뒤 원하는 줄에서 놓습니다. |
-| 취소 | 드래그 중 Esc를 누르거나 마우스 오른쪽 버튼을 누릅니다. |
+| 화면의 일부 | 시작점을 누르고 원하는 크기까지 드래그한 뒤 놓습니다. |
+| 긴 글이나 넓은 문서 | 본문에서 시작해 위·아래 또는 좌·우 경계에 잠시 머무릅니다. 한 번의 드래그에서 한 축으로 왕복할 수 있습니다. |
+| 채팅창 | 메시지에서 시작해 목록의 위쪽 경계로 끌면 이전 대화로 올라갑니다. 목록 밖으로 나가면 자동 스크롤이 멈춥니다. 페이지 전체를 캡처하려면 채팅창 바깥에서 시작하세요. |
+| Chrome의 Google 스프레드시트와 인식된 웹 표 | 행 번호, 열 문자, 눈금선이 보이게 하고 셀에서 시작하세요. 다른 변으로 옮기면 방향이 바뀌고 모서리에 머물면 대각선으로 이동합니다. 표 밖에서 놓아도 빠진 칸을 자동으로 확인합니다. |
 
-오른쪽 아래 미리보기를 클릭하면 크게 볼 수 있습니다. 우클릭하면 저장, 복사, 버리기를 선택할 수 있습니다. 그대로 두면 5초 뒤 데스크탑에 PNG로 저장하고 클립보드에도 복사합니다.
+경계에 가까울수록 빨라지고 안쪽으로 돌아오면 멈춥니다. 지나쳤다면 반대쪽으로 돌아와 원하는 곳에서 놓으세요. 10번 줄을 누르고 35번까지 갔다가 30번에서 놓으면 10~30번만 담깁니다. 드래그 중 **Esc** 또는 **우클릭**으로 취소할 수 있습니다.
 
-한 번에 한 화면의 세로 스크롤 영역 하나를 지원합니다. 앱이 스크롤 영역 정보를 제공하지 않아 민트색 경계가 보이지 않으면 일반 캡처만 가능합니다.
+## 미리보기와 저장
 
-## 권한과 개인정보
+오른쪽 아래 미리보기를 그대로 두면 **5초 뒤 데스크탑에 PNG를 저장하고 클립보드에 복사**합니다. 포인터를 올려 두면 자동 저장이 멈춥니다.
 
-**화면 기록**은 이미지를 만들 때, **손쉬운 사용**은 스크롤할 영역을 찾고 움직일 때 사용합니다. Snippy가 캡처한 이미지는 Mac 안에서 처리하며 외부 서버에 전송하지 않습니다.
+- **클릭**하면 전체 이미지를 크게 볼 수 있습니다.
+- **우클릭**하면 저장 및 복사, 파일만 저장, 다른 이름으로 저장, 복사만 하기, 버리기를 선택할 수 있습니다.
+- **일부만 캡처됨**이 보이면 자동 저장되지 않습니다. 확인한 구간이 필요하면 다음 캡처를 시작하기 전에 직접 저장하세요.
 
-**0.4.1부터 사용 통계 공유가 기본으로 켜집니다.** 일반·스크롤 캡처, 취소, 실패, 저장·복사 및 버리기 횟수를 기기에서 집계하고, 기능 개선을 위해 사용 기록이 있을 때 하루 최대 한 번 PostHog 미국 서버에 보냅니다. PostHog는 연결 시 IP 주소를 받지만 새로 저장하는 통계 이벤트에서는 이 주소를 제외합니다. 이 서버 설정은 0.4.1에도 적용됩니다. 위치 분석과 개인 프로필 생성을 요청하지 않으며, 이미지, 클립보드 내용, 파일명, 창 제목, URL, 사용자 및 기기 ID를 통계에 포함하지 않습니다.
+## 원하는 대로 캡처되지 않을 때
 
-- 메뉴 막대에서 **사용 통계 공유**를 해제하면 전송이 중지되고 이 Mac에 쌓인 통계와 전송 대기분이 삭제됩니다. 이미 전송한 수치는 영향을 받지 않습니다.
-- **설정 및 사용법… → 사용 통계…**에서 항목별 횟수와 설정을 확인할 수 있습니다. 통계를 꺼도 캡처와 업데이트 기능을 계속 사용할 수 있습니다.
+| 증상 | 확인할 내용 |
+| --- | --- |
+| 민트색 경계가 없거나 바깥에 보임 | 목록이나 셀 본문에서 다시 시작하세요. 스크롤 영역을 찾지 못한 곳에서는 일반 캡처만 가능합니다. |
+| 화면 맞추는 중 · 목록 위치 확인 중 | 추가 스크롤을 잠시 멈추고 화면을 비교하고 있습니다. 경계에서 기다리거나 손을 놓고 확인된 구간을 보세요. |
+| 최대 길이 | 누적 영역 한도는 6,400만 픽셀입니다. 손을 놓거나 이미 지나온 범위 안에서 끝점을 줄이세요. |
+| 영상이 화면 대부분을 가림 | 주변 글자가 보이도록 창을 넓혀 보세요. 화면에 고정되거나 한 화면보다 큰 영상은 한 장면으로 담기 어려울 수 있습니다. |
 
-누구나 무료로 내려받아 사용할 수 있습니다. 이 저장소에는 사용 안내와 아이콘만 담겨 있습니다. 설치할 때는 GitHub가 자동 생성하는 소스 압축 파일 대신 **Snippy.dmg**를 선택하세요.
+한 번에 한 디스플레이의 스크롤 영역 하나를 캡처합니다. 표에서 확인할 수 없는 빈 부분이 남으면 불완전한 이미지를 저장하지 않습니다.
+
+## 권한과 사용 통계
+
+**화면 기록**은 화면 이미지를 읽고 **손쉬운 사용**은 드래그와 스크롤을 처리하는 데 씁니다. 캡처 이미지는 Mac에서 처리하며 외부로 보내지 않습니다.
+
+**사용 통계 공유는 기본으로 켜집니다.** 일반·스크롤 캡처, 취소, 실패, 저장·복사, 버리기 횟수를 Mac에서 집계하고 사용 기록이 있을 때 하루 최대 한 번 PostHog 미국 서버에 보냅니다. 연결 시 전달되는 IP 주소는 새로 저장하는 통계 이벤트에서 제외합니다. 위치 분석과 개인 프로필 생성을 요청하지 않습니다. 이미지, 클립보드 내용, 파일명, 창 제목, URL, 사용자 및 기기 ID는 통계에 포함하지 않습니다.
+
+메뉴 막대에서 **사용 통계 공유**를 끄면 전송이 중지되고 이 Mac의 누적 횟수와 전송 대기분이 삭제됩니다. 이미 전송한 합계는 유지됩니다. **설정 및 사용법… → 사용 통계…**에서 항목별 횟수를 확인할 수 있습니다. 캡처와 업데이트 기능은 통계를 꺼도 사용할 수 있습니다.
 
 <details>
 <summary><strong>English · Download and quick start</strong></summary>
 
-[Download Snippy for Mac](https://github.com/junghoonshin3/snippy/releases/latest/download/Snippy.dmg) for free. Requires macOS 14 or later on Apple silicon or Intel. The app interface is in Korean.
+[Download Snippy for Mac](https://github.com/junghoonshin3/snippy/releases/latest/download/Snippy.dmg) for free. Requires macOS 14 or later on Apple silicon or Intel. The interface is in Korean. Drag Snippy to Applications and launch it there. This build is not notarized by Apple. If macOS blocks it, review [Apple’s safety guidance](https://support.apple.com/en-us/102445) and proceed only if you trust the source.
 
-Open the DMG, drag Snippy to Applications, and launch it there. This build is not notarized by Apple. If macOS blocks it, review [Apple’s safety guidance](https://support.apple.com/en-us/102445) and proceed only if you trust the source.
+Allow Screen Recording and Accessibility. Choose **캡처 시작** in the menu bar, drag inside the content and hold at a mint edge to scroll. Recognized grids also support diagonal scrolling at corners. Move back inside to stop and release to capture. Press Esc to cancel. Click the preview to inspect it or right-click for options. Complete captures save to your Desktop and clipboard after five seconds. Partial captures require a manual save.
 
-On version 0.3.2 or earlier, quit Snippy and replace it with the latest version once. From 0.4.0, use **업데이트 확인…** in the menu bar. Snippy checks GitHub daily by default. To turn this off, uncheck **새 버전 자동 확인**. You choose when to install.
+From 0.4.0, select **업데이트 확인…** in the menu bar. Older versions require one manual replacement. Snippy checks GitHub daily by default. You decide when to install.
 
-Allow Screen Recording and Accessibility, then choose **캡처 시작** from the menu bar. Drag inside a scrollable area and hold near its mint top or bottom edge. Move back inside to stop scrolling and release to capture. Right-click the preview to choose an action. After five seconds, Snippy saves a PNG to the Desktop and copies the image to the clipboard. Captures are processed locally.
-
-From 0.4.1, **usage sharing is on by default**. When the app is used, it sends counts of capture and export actions to PostHog in the US at most once per day. PostHog receives the connection IP address and excludes it from newly stored events, including those from 0.4.1. Reports exclude captures, clipboard contents, filenames, window titles, URLs, and user and device IDs. To stop sharing and clear local and pending counts, uncheck **사용 통계 공유** in the menu bar. This does not delete prior reports.
+Captures stay on your Mac. **Usage sharing is on by default.** Snippy sends action counts to PostHog in the US at most once per day when used. PostHog receives the connection IP address and excludes it from new events. Reports exclude images, clipboard contents, filenames, window titles, URLs, and user and device IDs. Uncheck **사용 통계 공유** to stop sharing and clear local and pending counts. Previously sent reports are unaffected.
 
 </details>
