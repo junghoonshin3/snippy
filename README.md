@@ -29,6 +29,12 @@ Snippy는 Mac 메뉴 막대에서 실행하는 무료 스크롤 캡처 앱입니
 
 **0.3.2 이하**에서는 Snippy를 종료하고 최신 DMG로 기존 앱을 한 번 교체하세요. 이 저장소에는 사용 안내와 아이콘만 있습니다. GitHub가 자동 생성하는 소스 압축 파일에는 앱이 들어 있지 않습니다.
 
+### 로그인 시 자동 실행
+
+0.4.35부터 Snippy를 설치하거나 업데이트한 뒤 처음 열면 macOS 로그인 항목에 한 번 등록됩니다. 다음에 Mac에 로그인하면 메뉴 막대에 Snippy가 나타납니다. 캡처는 직접 시작할 때만 작동합니다.
+
+자동 실행을 끄려면 메뉴 막대의 Snippy 아이콘을 눌러 **로그인 시 자동 실행**을 해제하세요. **설정 및 사용법…**에서도 바꿀 수 있습니다. 지금 실행 중인 앱은 그대로 유지되며, 다음 로그인부터 자동으로 열리지 않습니다. macOS 승인이 필요하면 **로그인 항목 열기**에서 Snippy를 허용하세요.
+
 ## 스크롤 캡처 사용 예시
 
 선택한 영역만 밝게 표시됩니다. 스크롤할 곳이 여러 군데라면 움직이고 싶은 영역 안에서 드래그를 시작하세요.
@@ -61,6 +67,11 @@ Snippy는 Mac 메뉴 막대에서 실행하는 무료 스크롤 캡처 앱입니
 
 한 번에 한 디스플레이의 스크롤 영역 하나를 캡처합니다. 표에서 확인할 수 없는 빈 부분이 남으면 불완전한 이미지를 저장하지 않습니다.
 
+## 0.4.35에서 달라진 점
+
+- 로그인 시 자동 실행을 추가했습니다. Snippy나 macOS 시스템 설정에서 끄면 업데이트 후에도 꺼진 상태를 유지합니다.
+- 설정 창의 스크롤 캡처 안내를 한 문장으로 줄였습니다.
+
 ## 0.4.34에서 달라진 점
 
 ⌘⇧4를 누르면 배경이 이전보다 더 어두워집니다. 처음 클릭할 때부터 스크롤을 마칠 때까지 배경 밝기는 그대로 유지되고, 선택한 영역은 원래 밝기로 보입니다.
@@ -87,6 +98,8 @@ Snippy는 Mac 메뉴 막대에서 실행하는 무료 스크롤 캡처 앱입니
 Allow Screen Recording and Accessibility. In the app you’re using, choose **캡처 시작** from the Snippy menu. Drag to select an area and hold at a mint edge to scroll beyond the visible screen. Recognized grids also support diagonal scrolling at corners. Move back inside to stop and release to capture. Press Esc to cancel. Click the preview to inspect it or right-click for options. Complete captures save to your Desktop and clipboard after five seconds. Partial captures require a manual save.
 
 From 0.4.0, select **업데이트 확인…** in the menu bar. Older versions require one manual replacement. Snippy checks GitHub daily by default. You decide when to install.
+
+Starting with 0.4.35, Snippy opens at login by default. Uncheck **로그인 시 자동 실행** in the menu bar to turn it off. Your choice carries over to future updates.
 
 Captures stay on your Mac. **Usage sharing is on by default.** Snippy sends action counts to PostHog in the US at most once per day when used. PostHog receives the connection IP address and excludes it from new events. Reports exclude images, clipboard contents, filenames, window titles, URLs, and user and device IDs. Uncheck **사용 통계 공유** to stop sharing and clear local and pending counts. Previously sent reports are unaffected.
 
