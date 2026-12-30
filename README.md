@@ -67,6 +67,11 @@ Snippy는 Mac 메뉴 막대에서 실행하는 무료 스크롤 캡처 앱입니
 
 한 번에 한 디스플레이의 스크롤 영역 하나를 캡처합니다. 표에서 확인할 수 없는 빈 부분이 남으면 불완전한 이미지를 저장하지 않습니다.
 
+## 0.4.36에서 달라진 점
+
+- 사용 통계 공유가 켜져 있으면 캡처 후 바로 앱을 종료해도 종료 전에 전송을 시도합니다.
+- 전송에 실패하면 이 Mac에 횟수를 보관하고 다시 시도합니다. 앱을 다시 열어도 대기 중인 보고서는 유지됩니다.
+
 ## 0.4.35에서 달라진 점
 
 - 로그인 시 자동 실행을 추가했습니다. Snippy나 macOS 시스템 설정에서 끄면 업데이트 후에도 꺼진 상태를 유지합니다.
@@ -86,7 +91,9 @@ Snippy는 Mac 메뉴 막대에서 실행하는 무료 스크롤 캡처 앱입니
 
 **화면 기록**은 화면 이미지를 읽고 **손쉬운 사용**은 드래그와 스크롤을 처리하는 데 씁니다. 캡처 이미지는 Mac에서 처리하며 외부로 보내지 않습니다.
 
-**사용 통계 공유는 기본으로 켜집니다.** 일반·스크롤 캡처, 취소, 실패, 저장·복사, 버리기 횟수를 Mac에서 집계하고 사용 기록이 있을 때 하루 최대 한 번 PostHog 미국 서버에 보냅니다. 연결 시 전달되는 IP 주소는 새로 저장하는 통계 이벤트에서 제외합니다. 위치 분석과 개인 프로필 생성을 요청하지 않습니다. 이미지, 클립보드 내용, 파일명, 창 제목, URL, 사용자 및 기기 ID는 통계에 포함하지 않습니다.
+**사용 통계 공유는 기본으로 켜집니다.** 일반·스크롤 캡처, 취소, 실패, 저장·복사, 버리기 횟수를 Mac에서 집계합니다. 0.4.36부터는 첫 동작 후 약 8초간 모은 횟수를 PostHog 미국 서버로 보냅니다. 사용량에 따라 하루에 여러 번 전송할 수 있습니다. 재시도할 때는 같은 보고서 번호와 최초 전송 시각을 사용합니다.
+
+연결 시 전달되는 IP 주소는 새로 저장하는 통계 이벤트에서 제외합니다. 위치 분석과 개인 프로필 생성을 요청하지 않습니다. 이미지, 클립보드 내용, 파일명, 창 제목, URL, 사용자 및 기기 ID는 통계에 포함하지 않습니다.
 
 메뉴 막대에서 **사용 통계 공유**를 끄면 전송이 중지되고 이 Mac의 누적 횟수와 전송 대기분이 삭제됩니다. 이미 전송한 합계는 유지됩니다. **설정 및 사용법… → 사용 통계…**에서 항목별 횟수를 확인할 수 있습니다. 캡처와 업데이트 기능은 통계를 꺼도 사용할 수 있습니다.
 
@@ -101,6 +108,6 @@ From 0.4.0, select **업데이트 확인…** in the menu bar. Older versions re
 
 Starting with 0.4.35, Snippy opens at login by default. Uncheck **로그인 시 자동 실행** in the menu bar to turn it off. Your choice carries over to future updates.
 
-Captures stay on your Mac. **Usage sharing is on by default.** Snippy sends action counts to PostHog in the US at most once per day when used. PostHog receives the connection IP address and excludes it from new events. Reports exclude images, clipboard contents, filenames, window titles, URLs, and user and device IDs. Uncheck **사용 통계 공유** to stop sharing and clear local and pending counts. Previously sent reports are unaffected.
+Captures stay on your Mac. **Usage sharing is on by default.** Starting with 0.4.36, Snippy groups action counts for about eight seconds and sends them to PostHog in the US. This can happen several times a day. Snippy tries to send pending counts when you quit and retries failed reports across launches using the same report ID and original transmission time. PostHog receives the connection IP address and excludes it from new events. Reports exclude images, clipboard contents, filenames, window titles, URLs, and user and device IDs. Uncheck **사용 통계 공유** to stop sharing and clear local and pending counts. Previously sent reports are unaffected.
 
 </details>
