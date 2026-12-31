@@ -56,6 +56,14 @@ Snippy는 Mac 메뉴 막대에서 실행하는 무료 스크롤 캡처 앱입니
 - **우클릭**하면 저장 및 복사, 파일만 저장, 다른 이름으로 저장, 복사만 하기, 버리기를 선택할 수 있습니다.
 - **일부만 캡처됨**이 보이면 자동 저장되지 않습니다. 확인한 구간이 필요하면 다음 캡처를 시작하기 전에 직접 저장하세요.
 
+### 캡처 효과음
+
+캡처가 완료되면 미리보기가 나타날 때 ‘찰칵’ 소리가 한 번 납니다. 취소하거나 실패한 경우, 일부만 캡처된 경우에는 소리가 나지 않습니다.
+
+**설정 및 사용법… → 캡처 효과음**에서 **파일 선택…**을 누르고 30초 이하의 WAV, MP3, M4A 또는 AIFF 파일을 고르세요. 선택한 파일은 이 Mac에 복사되므로 원본을 옮겨도 됩니다. **미리 듣기**로 소리를 확인하고, 효과음 메뉴에서 **찰칵 (기본)**, 마지막으로 선택한 파일 또는 **끔**을 고를 수 있습니다.
+
+macOS에서 사용자 인터페이스 효과음을 끄면 미리 듣기와 캡처 효과음이 모두 꺼집니다.
+
 ## 원하는 대로 캡처되지 않을 때
 
 | 증상 | 확인할 내용 |
@@ -66,6 +74,11 @@ Snippy는 Mac 메뉴 막대에서 실행하는 무료 스크롤 캡처 앱입니
 | 영상이 화면 대부분을 가림 | 주변 글자가 보이도록 창을 넓혀 보세요. 화면에 고정되거나 한 화면보다 큰 영상은 한 장면으로 담기 어려울 수 있습니다. |
 
 한 번에 한 디스플레이의 스크롤 영역 하나를 캡처합니다. 표에서 확인할 수 없는 빈 부분이 남으면 불완전한 이미지를 저장하지 않습니다.
+
+## 0.4.37에서 달라진 점
+
+- 캡처 완료를 알리는 셔터음을 추가했습니다. **설정 및 사용법…**에서 원하는 효과음으로 바꾸거나 끌 수 있습니다.
+- **업데이트 확인…**을 **Snippy 종료** 바로 위로 옮기고 메뉴 항목을 왼쪽으로 정렬했습니다.
 
 ## 0.4.36에서 달라진 점
 
@@ -105,6 +118,8 @@ Snippy는 Mac 메뉴 막대에서 실행하는 무료 스크롤 캡처 앱입니
 Allow Screen Recording and Accessibility. In the app you’re using, choose **캡처 시작** from the Snippy menu. Drag to select an area and hold at a mint edge to scroll beyond the visible screen. Recognized grids also support diagonal scrolling at corners. Move back inside to stop and release to capture. Press Esc to cancel. Click the preview to inspect it or right-click for options. Complete captures save to your Desktop and clipboard after five seconds. Partial captures require a manual save.
 
 From 0.4.0, select **업데이트 확인…** in the menu bar. Older versions require one manual replacement. Snippy checks GitHub daily by default. You decide when to install.
+
+Starting with 0.4.37, a short shutter click plays when a capture succeeds. Under **설정 및 사용법… → 캡처 효과음**, choose **파일 선택…** to use a WAV, MP3, M4A or AIFF file up to 30 seconds long. Select **미리 듣기** to preview it or **끔** to silence the sound. Your audio stays on this Mac.
 
 Starting with 0.4.35, Snippy opens at login by default. Uncheck **로그인 시 자동 실행** in the menu bar to turn it off. Your choice carries over to future updates.
 
