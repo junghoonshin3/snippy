@@ -16,7 +16,7 @@ Snippy는 Mac 메뉴 막대에서 실행하는 무료 스크롤 캡처·화면 �
 
 지금 사용 중인 앱에서 **⌘⇧4**를 누르고 원하는 영역을 드래그하세요. 마우스를 누른 채 민트색 경계에 잠시 머무르면 화면이 자동으로 스크롤되며 선택 영역이 늘어납니다. **손을 놓으면 처음 누른 곳부터 놓은 곳까지 한 장의 이미지로 담깁니다.**
 
-움직이는 화면을 담으려면 **⌘⇧6**을 누르고 녹화할 영역을 드래그하세요. **⌘⇧6**을 다시 눌러 녹화를 끝내고 원하는 구간을 MP4나 반복 GIF로 저장할 수 있습니다.
+움직이는 화면을 담으려면 **⌘⇧6**을 누르고 녹화할 영역을 드래그하세요. **⌘⇧6**을 다시 눌러 녹화를 끝내고 원하는 구간을 소리 있는 MP4나 무음 반복 GIF로 저장할 수 있습니다.
 
 ## 설치와 업데이트
 
@@ -52,12 +52,16 @@ Snippy는 Mac 메뉴 막대에서 실행하는 무료 스크롤 캡처·화면 �
 
 ## 움짤 녹화
 
-1. **⌘⇧6** 또는 메뉴 막대의 **움짤 녹화**를 선택합니다. 원하는 영역을 드래그하고 마우스를 놓으면 무음 녹화가 시작됩니다. 영역 선택 중에는 **Esc** 또는 우클릭으로 취소합니다.
+1. **⌘⇧6** 또는 메뉴 막대의 **움짤 녹화**를 선택합니다. 원하는 영역을 드래그하고 마우스를 놓으면 녹화가 시작됩니다. 영역 선택 중에는 **Esc** 또는 우클릭으로 취소합니다.
 2. 평소처럼 마우스와 키보드를 사용하세요. 녹화 막대에 경과 시간과 파일 크기가 표시됩니다. 시간을 드래그해 막대를 옮기거나 **일시정지**했다가 재개할 수 있습니다. 빨간 테두리와 녹화 막대는 영상에서 제외됩니다.
 3. **종료**를 누르거나 **⌘⇧6**을 다시 누르세요. 녹화 시간에 제한은 없습니다. 디스크 공간이 부족하거나 화면 기록이 끊기면 중단될 수 있습니다.
 4. 반복 미리보기에서 양쪽 손잡이로 구간을 고릅니다. 스페이스 바로 재생과 일시정지를 전환합니다. **MP4** 또는 **GIF**를 골라 **저장…**하거나 **복사**하세요.
 
-기본 설정은 30 fps, 커서 숨김입니다. **설정 및 사용법…**에서 15·20·30 fps와 커서 포함 여부를 선택하세요. 긴 녹화에는 MP4를 권장합니다. GIF는 긴 변이 최대 800픽셀이며 반복 재생됩니다.
+**시스템 소리는 기본으로 켜져 있습니다.** 선택 영역 밖의 앱이나 알림 소리도 녹음될 수 있습니다. 마이크는 사용하지 않습니다. 소리를 녹음하지 않으려면 시작 전에 **설정 및 사용법… → 움짤 녹화 → 시스템 소리**를 끄세요.
+
+녹화 후 **MP4**를 선택하면 소리와 화면을 함께 미리 볼 수 있습니다. **소리 포함**을 해제하면 저장하거나 복사하는 MP4에서 오디오 트랙을 제거합니다. **GIF**는 항상 무음입니다.
+
+기본 프레임률은 30 fps이며 커서는 숨깁니다. **설정 및 사용법…**에서 15·20·30 fps와 커서 포함 여부를 선택하세요. 긴 녹화에는 MP4를 권장합니다. GIF는 긴 변이 최대 800픽셀이며 반복 재생됩니다.
 
 ## PNG 미리보기와 저장
 
@@ -85,6 +89,11 @@ macOS에서 사용자 인터페이스 효과음을 끄면 미리 듣기와 캡�
 | 영상이 화면 대부분을 가림 | 주변 글자가 보이도록 창을 넓혀 보세요. 화면에 고정되거나 한 화면보다 큰 영상은 한 장면으로 담기 어려울 수 있습니다. |
 
 한 번에 한 디스플레이의 스크롤 영역 하나를 캡처합니다. 표에서 확인할 수 없는 빈 부분이 남으면 불완전한 이미지를 저장하지 않습니다.
+
+## 0.4.39에서 달라진 점
+
+- **움짤 녹화**에 Mac에서 재생되는 소리가 기본으로 포함됩니다. 일시정지하거나 구간을 자르면 소리도 화면에 맞춰 편집됩니다.
+- 녹화 전에 **시스템 소리**를 끄거나, 미리보기에서 **소리 포함**을 해제해 무음 MP4를 만들 수 있습니다.
 
 ## 0.4.38에서 달라진 점
 
@@ -118,7 +127,7 @@ macOS에서 사용자 인터페이스 효과음을 끄면 미리 듣기와 캡�
 
 ## 권한과 사용 통계
 
-**화면 기록**은 화면 이미지를 읽고 **손쉬운 사용**은 드래그와 스크롤을 처리하는 데 씁니다. 캡처 이미지와 영상은 Mac에서 처리하며 외부로 보내지 않습니다.
+**화면 기록**은 화면 이미지를 읽고 **손쉬운 사용**은 드래그와 스크롤을 처리하는 데 씁니다. 캡처 이미지와 녹화한 영상 및 소리는 Mac에서 처리하며 외부로 보내지 않습니다.
 
 녹화 원본은 이 Mac의 임시 폴더에 MP4로 기록하고 저장·복사·버리기가 끝나면 삭제합니다. 복사한 파일은 붙여넣기를 위해 임시 폴더에 따로 두며, 같은 실행 중에 다음 영상을 복사하면 이전 복사본을 지웁니다.
 
@@ -135,7 +144,9 @@ macOS에서 사용자 인터페이스 효과음을 끄면 미리 듣기와 캡�
 
 Allow Screen Recording and Accessibility. In the app you’re using, choose **캡처 시작** from the Snippy menu. Drag to select an area and hold at a mint edge to scroll beyond the visible screen. Recognized grids also support diagonal scrolling at corners. Move back inside to stop and release to capture. Press Esc to cancel. Click the preview to inspect it or right-click for options. Complete captures save to your Desktop and clipboard after five seconds. Partial captures require a manual save.
 
-Starting with 0.4.38, press **⌘⇧6** or choose **움짤 녹화** to record a region. Drag to select the area and release to start. The recording is silent. You can pause and resume, then press **⌘⇧6** again to stop. Trim the clip in the looping preview and save or copy it as an MP4 or animated GIF.
+Starting with 0.4.38, press **⌘⇧6** or choose **움짤 녹화** to record a region. Drag to select the area and release to start. You can pause and resume, then press **⌘⇧6** again to stop. Trim the clip in the looping preview and save or copy it as an MP4 or animated GIF.
+
+Starting with 0.4.39, **시스템 소리** (system audio) is on by default. Audio from apps outside the selected area and notifications may be recorded. Snippy does not use the microphone. Turn **시스템 소리** off under **설정 및 사용법… → 움짤 녹화** before recording, or uncheck **소리 포함** in the preview to remove audio from the exported MP4. GIFs are always silent.
 
 From 0.4.0, select **업데이트 확인…** in the menu bar. Older versions require one manual replacement. Snippy checks GitHub daily by default. You decide when to install.
 
